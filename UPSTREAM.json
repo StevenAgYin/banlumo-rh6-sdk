@@ -1,0 +1,194 @@
+{
+  "repository": "https://github.com/RuiYanDexHand/RH6",
+  "tree_sha": "ad0fe40e791013b5df0ebb5cdad2f86c34352afb",
+  "retrieved": "2026-11-20",
+  "scope": "Only ROS 2 package source covered by explicit Apache License 2.0 package declarations. No claim about repository-wide licensing.",
+  "files": [
+    {
+      "path": "ros2_ws/src/rh6_msg/CMakeLists.txt",
+      "upstream_path": "cpp/rh6_msg/CMakeLists.txt",
+      "sha256": "a73f002466ed30060ca5a66eb4d1b7dd94191a2a6794f17066ac4e8964f62570",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_msg/package.xml",
+      "upstream_path": "cpp/rh6_msg/package.xml",
+      "sha256": "47b6c38e23cb7fd04e77d5f133467e2d7756f664bf167c9a60f214f7cd6f96b2",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_msg/msg/Rh6Msg.msg",
+      "upstream_path": "cpp/rh6_msg/msg/Rh6Msg.msg",
+      "sha256": "dbbf04e2e7742bd477c510ebab4c1768483ebd19c90cdbd887d6176e6f48fe11",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_msg/msg/Tactile.msg",
+      "upstream_path": "cpp/rh6_msg/msg/Tactile.msg",
+      "sha256": "dca256fb89ac560ee1fa1656f0552ea4bb4f8249612fc7fb18047fb8d085fa6d",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_cmd/CMakeLists.txt",
+      "upstream_path": "cpp/rh6_cmd/CMakeLists.txt",
+      "sha256": "e4cee85374baa390a00cd84f1f740cb174dcbb1df86af1c2a2771215574f9f92",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_cmd/package.xml",
+      "upstream_path": "cpp/rh6_cmd/package.xml",
+      "sha256": "c9a1c023c38a0b0be5759b9a2a3529d5e7f5f7301a9d00183a349f6ec01995c4",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_cmd/msg/Rh6Cmd.msg",
+      "upstream_path": "cpp/rh6_cmd/msg/Rh6Cmd.msg",
+      "sha256": "e8de608a59b593c968527b9c71e21e27c2b5255a920ec7c679a2907d05171dfc",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_cmd/srv/Rh6fk.srv",
+      "upstream_path": "cpp/rh6_cmd/srv/Rh6fk.srv",
+      "sha256": "f8148f6403a623369b213f05420688798d946d83d3f1bd1ac17e4f7f32908637",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_cmd/srv/QueryTactile.srv",
+      "upstream_path": "cpp/rh6_cmd/srv/QueryTactile.srv",
+      "sha256": "857303abbba2b3a4ad667781389a32619d7f5b85aa09188ca44e17fb99cc934a",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_cmd/srv/Rh6ik.srv",
+      "upstream_path": "cpp/rh6_cmd/srv/Rh6ik.srv",
+      "sha256": "d1e1ee3018c5f48297e8550f921e4a79073eea01328707e1c2d36a0bb9444f00",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/CMakeLists.txt",
+      "upstream_path": "cpp/rh6_ctrl/CMakeLists.txt",
+      "sha256": "2218d74fab47f08ef459e33e7490f3cd46e823e76103cc0824751833a2e70fbb",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/package.xml",
+      "upstream_path": "cpp/rh6_ctrl/package.xml",
+      "sha256": "401eb2c42ab1139e9504e86ce65b4c367f3eb58d3ad041883c88add9c9fbd44d",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/config/rh6_params.yaml",
+      "upstream_path": "cpp/rh6_ctrl/config/rh6_params.yaml",
+      "sha256": "3b11bfbb16fc7c90c1b5f01d3b0090cd8c92709fa0a569d6cd4e6de9031fb8c1",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/urdf/ruihand6y.urdf",
+      "upstream_path": "cpp/rh6_ctrl/urdf/ruihand6y.urdf",
+      "sha256": "f0133aabaad9f0ce29379c1f7cdeee024fc6efc118f167d070d9191291c00f0f",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/urdf/ruihand15z.urdf",
+      "upstream_path": "cpp/rh6_ctrl/urdf/ruihand15z.urdf",
+      "sha256": "712b1706dfea650ba3babf2d88570392cd5acf665ba15a7eb9f8a1d114e173bd",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/urdf/ruihand6z.urdf",
+      "upstream_path": "cpp/rh6_ctrl/urdf/ruihand6z.urdf",
+      "sha256": "e454c871f17e3fae506fe8335902e7d9662c678c9adef03a69fcaac2322f8bb6",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/launch/BothHandsSine.launch.py",
+      "upstream_path": "cpp/rh6_ctrl/launch/BothHandsSine.launch.py",
+      "sha256": "95e78cfe4a22aee08a65d98e31baa01fb3941dc988f7beb0cbc62281639273c4",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/launch/view_both_hands_tf_prefix.launch.py",
+      "upstream_path": "cpp/rh6_ctrl/launch/view_both_hands_tf_prefix.launch.py",
+      "sha256": "abf2ba216945268d613b8c3d9b09ecd8dbae91c8ba90238e9f00b12a577881ea",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/launch/view_rh6_rviz.launch.py",
+      "upstream_path": "cpp/rh6_ctrl/launch/view_rh6_rviz.launch.py",
+      "sha256": "696deb77f5cd07e6f8567e959fd79d776a2abab22ab93e9db2a4a6de14d57be6",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/launch/view_single_hand.launch.py",
+      "upstream_path": "cpp/rh6_ctrl/launch/view_single_hand.launch.py",
+      "sha256": "8c453ce749ba9c3de7ef16b9df5ff3a8e4e4430fee6e905bbf386d29a97aeba0",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/launch/view_both_hands_rviz.launch.py",
+      "upstream_path": "cpp/rh6_ctrl/launch/view_both_hands_rviz.launch.py",
+      "sha256": "1267d53b8a9e4fbb468711d2f29cb6542488c6152e0ee276dbe7c5f180c5540a",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/launch/BothHands.launch.py",
+      "upstream_path": "cpp/rh6_ctrl/launch/BothHands.launch.py",
+      "sha256": "592dcec26cedb4e224deb830b1c139c810aeb97073fbeac6a1386525cd0d1f42",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/include/can_socket.h",
+      "upstream_path": "cpp/rh6_ctrl/include/can_socket.h",
+      "sha256": "9ac6e90de24e6220d9226c952578148f4f2f1e15b624b00b4c5b423f2c254af9",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/include/ryhandlib_port.h",
+      "upstream_path": "cpp/rh6_ctrl/include/ryhandlib_port.h",
+      "sha256": "405ea0528ff341716abedc3a054bc64680d5687f3840e8b4e3fadea95ce190ba",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/include/rh6_ctrl.hpp",
+      "upstream_path": "cpp/rh6_ctrl/include/rh6_ctrl.hpp",
+      "sha256": "b066c80b37e7cd96bf3fb25b953cbef0cf82c9a06de7ff2643ee0339d51217f5",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/include/rh6_test.hpp",
+      "upstream_path": "cpp/rh6_ctrl/include/rh6_test.hpp",
+      "sha256": "13b34a9d9f132d547df88ce1d9aec86f51139ac4fbc576d5905bb70f8476333b",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/src/rh6_test.cpp",
+      "upstream_path": "cpp/rh6_ctrl/src/rh6_test.cpp",
+      "sha256": "5a8796e6138f294e1782790568d196570886520b2d2410bea3665b1cb0f7e16b",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/src/can_socket.c",
+      "upstream_path": "cpp/rh6_ctrl/src/can_socket.c",
+      "sha256": "b558a66176e9a51b8ca7341534bfeb01af87f93f5afcfa02b1d8e3342bf9feef",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/src/rh6_ctrl.cpp",
+      "upstream_path": "cpp/rh6_ctrl/src/rh6_ctrl.cpp",
+      "sha256": "c2b339dc496fb8cd1b5e763b2f8ae96caa0a7fe2c85c050163a935f41929ba63",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/src/ryhandlib_port.c",
+      "upstream_path": "cpp/rh6_ctrl/src/ryhandlib_port.c",
+      "sha256": "afa09144ecbb9bb45435a00481d77670d7c8a3d73457383f55d327dee7803c30",
+      "license_declaration": "Apache License 2.0"
+    },
+    {
+      "path": "ros2_ws/src/rh6_ctrl/src/rh6_kinematics.cpp",
+      "upstream_path": "cpp/rh6_ctrl/src/rh6_kinematics.cpp",
+      "sha256": "84009452bc9829cf14459f4bc928a2372c01cf30c094a1b02620baec2cef097b",
+      "license_declaration": "Apache License 2.0"
+    }
+  ]
+}

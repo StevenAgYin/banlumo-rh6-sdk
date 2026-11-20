@@ -1,0 +1,6 @@
+uint8 motor_id
+---
+
+uint16[8] chanal
+uint16 heli
+bool[8] valid

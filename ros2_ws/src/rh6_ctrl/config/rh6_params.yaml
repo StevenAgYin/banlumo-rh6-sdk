@@ -1,0 +1,18 @@
+# RH6 Hand Control Configuration
+
+# Control mode: "normal" for real hardware, "simulation" for simulation
+control_type: "normal"
+
+# CAN interface configuration
+can_interface: "can0"
+
+# Topic names
+ryhand_pub_topic_name: "/rh6_status"
+ryhand_sub_topic_name: "/rh6_cmd"
+
+# Tactile sensor configuration
+# Available fingers: thumb, index, middle, ring, pinky
+tactile_fingers: ["middle"]
+
+# Default joint positions (in radians) for initialization
+default_joint_positions: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
