@@ -1,4 +1,4 @@
-# Banlumo RH6 SDK
+# Banlumo GZ0611V1 integration resources
 
 Selected C/C++ ROS 2 source and English integration notes for a 6-DOF hand (upstream repository description also names RH2).
 
@@ -8,7 +8,7 @@ Selected C/C++ ROS 2 source and English integration notes for a 6-DOF hand (upst
 
 For product selection and technical coordination: **yinaiguo@gmail.com** · https://www.banlumo.com/
 
-Confirm the exact commercial model, left/right side, hardware revision, firmware and matching software with Banlumo. RH6 is the source package designation; it is not proof of compatibility with a similarly named RY-H product. No hardware or production performance has been validated by Banlumo.
+GZ0611V1 is the current commercial designation. Confirm the exact configuration, left/right side, hardware revision, firmware and matching software with Banlumo. RH6 is the source package designation; it is not proof of compatibility with the GZ0611V1 commercial product. No hardware or production performance has been validated by Banlumo.
 
 ## Contents
 

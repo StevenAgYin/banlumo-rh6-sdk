@@ -8,3 +8,7 @@
 - Added English integration/support material and an offline validator.
 - Excluded vendor binaries, lib directory headers, CAD meshes, caches and unrelated source.
 - Left controller behavior unchanged. No ROS build or hardware compatibility claim.
+
+## 2026-12-12
+
+- Updated current commercial product labels to GZ1621V2 / GZ0611V1 as applicable. Source package names, license notices, provenance and hardware behavior remain unchanged.
