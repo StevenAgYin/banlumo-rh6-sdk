@@ -1,12 +1,16 @@
 # Banlumo GZ0611V1 integration resources
 
-Selected C/C++ ROS 2 source and English integration notes for a 6-DOF hand (upstream repository description also names RH2).
+The [Banlumo GZ0611V1](https://www.banlumo.com/#product-gz0611v1) is a five-finger dexterous hand with 6 active degrees of freedom and 11 joints. This repository provides C/C++ and ROS 2 integration resources.
+
+[English brochure](https://www.banlumo.com/assets/gz0611v1-brochure-en.pdf) · [中文彩页](https://www.banlumo.com/assets/gz0611v1-brochure-zh.pdf)
+
+For OEM or ODM projects, contact Banlumo to discuss the minimum initial order quantity and custom development requirements.
 
 **Development source preview — not a standalone, tested SDK.**
 
 ## Contact Banlumo
 
-For product selection and technical coordination: **yinaiguo@gmail.com** · https://www.banlumo.com/
+For product selection and technical coordination: **hello@banlumo.com** · https://www.banlumo.com/
 
 GZ0611V1 is the current commercial designation. Confirm the exact configuration, left/right side, hardware revision, firmware and matching software with Banlumo. RH6 is the source package designation; it is not proof of compatibility with the GZ0611V1 commercial product. No hardware or production performance has been validated by Banlumo.
 

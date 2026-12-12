@@ -5,7 +5,7 @@
   <name>rh6_msg</name>
   <version>0.0.1</version>
   <description>ROS2 package with custom message status for rh6</description>
-  <maintainer email="yinaiguo@gmail.com">Banlumo</maintainer>
+  <maintainer email="hello@banlumo.com">Banlumo</maintainer>
   <license>Apache License 2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
